@@ -3,39 +3,49 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>马帅：农场与城市</title>
-<link rel="stylesheet" href="style/interface.css">
+<title>马帅城市</title>
 <script src="js/script.js"></script>
 </head>
 <style>
 body{
 background-color:#87CEED;
 }
+#introducebox_msc{
+  padding: 20;
+  border:3px  solid rgba(255,255,255,0.1);
+  border-radius:8px;
+  background-color:rgba(255,255,255,0.2);
+  box-shadow: 0 0px 5px rgba(0.1,0.1,0.1,0.2);
+  z-index:15px;
+  position:relative;
+  width:500px;
+  height:800px;
+}
 </style>
 <body>
 <center>
 <h1>马帅城市</h1>
 </center>
-<ul id="introducebox">
-<li>这是balangstudio的一部重要作品，使用godot4引擎制作</li>
-<li>2025.6.26开始发布至GitHub，可供下载；链接：
-<li>正式版（旧）：https://github.com/jiasas888b/MaShuai-Farm-2-Godot-Edition-apk/releases</li>
-<li>全版本：https://github.com/jiasas888b/MaShuai-Farm-2-Godot-Edition-APK-all/releases</li>
-<li>2025.10.22首发"itch.io"可供下载</li>
-<li>https://jiasas888.itch.io/mashuai-farm-2</li>
-<li>2025.12.21首次在itch.io上公布网页版</li>
-<li>https://jiasas888.itch.io/mashuai-farm-2-web</li>
-<li>2026.3更名马帅城市，此前叫做马帅养殖场2godot版</li>
-<b>您可以在github上报告漏洞或提出建议！</b>
-<li>https://github.com/jiasas888b/MaShuai-Farm-2-Godot-Edition-APK-all/issues</li>
-<li>从2025.3.28/2025.4.4开始开发</li>
-<li>两个日期分别表示：</li>
-<li>2025.3.28demo期间的开发版本，可称之为pre-alpha</li>
-<li>2025.4.4demo项目文件失效因而重启的项目，整合后发布的demo版（2025.4.6），之后进入了alpha测试阶段</li>
-<h3>开发者</h3>
+<ul id="introducebox_msc">
+<h3>简介</h3>
+<p>游戏首次构建在2025.3.28，2025.4.24因项目损坏重建项目，持续至今。</p>
+<a href="https://github.com/jiasas888b/MaShuai-Farm-City/releases">游戏GitHub下载链接</a>
+<a href="https://github.com/jiasas888b/MaShuai-Farm-City/issues">bug反馈</a>
+<a href="https://github.com/jiasas888b/MaShuai-Farm-City/blob/alpha-version/platform.md">平台发布历史</a>
+<b>游玩</b>
+<p>游戏目前处于非常早期的开发阶段，玩家可以在城市中自由探索，可以拾取部分食物和物品，拥有血量目前仅有摔落伤害。玩家可以开车和种地，需要在马帅公园旁的大卖部购买锄头种地。背包内食物可以回血</p>
+<p>键盘控制：WASD移动；space跳跃；shift疾跑；R开关门（0.6.1起改为E）；E上下车；C切换视角；G交互（未来将更改为E）</p>
+<p>驾车键盘：WASD移动；space刹车</p>
 <li>Jiasas,gvw-SM2</li>
 <h3>历史</h3>
 <ui>
+  <b>2025.5.8</b>
+  <li>alpha 0.1.1更新。加入了一些测试物体，包括柱子，长方体房屋等。地面材质改为板油路。加入了马帅养殖场的围墙。但是当时是围死的进不去。</li>
+  <li>此版本内部文件中加入了早期马帅蛋测试</li>
+  <b>2025.4.28</b>
+  <li>alpha 0.1.0更新。加入设置界面，可更改分辨率和fps上限。重新加入npc</li>
+  <b>2025.4.24-2025.4.26</b>
+  <li>Demo版，因为项目崩溃重制项目，整合主要内容。玩家基础移动，疾跑，动态太阳光等</li>
   <b>2025.4.19</b>
   <li>更新了引擎版本至4.4.1，主界面的排版进行了优化，YouTube跳转按钮下载右键也可以点击进入了，而不仅仅只有左键</li>
   <b>2025.4.13</b>
