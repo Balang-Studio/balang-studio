@@ -4,13 +4,45 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>各游戏版本信息</title>
-<link rel="stylesheet" href="style/style.css">
 </head>
 <style>
 body{
 background-color:#87CEED;
 user-select: none;
 animation: fadeIn 1.5s ease-out;
+}
+@keyframes fadeIn{
+  from { opacity: 0.5; transform: translateY(-200px); }
+  to{ opacity:1; transform:translateY(0px);}
+}
+#title{
+background: linear-gradient(135deg, #a1e6cf 0%, #4a9c60 100%);
+color:transparent;
+-webkit-backgraound-clip:text;
+background-clip:text;
+}
+.news_stable{
+  width: 250px;
+  height: 600px;
+  background-color: rgba(200,200,200,0.8);
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 0px 10px rgba(255,255,255,0.1);
+}
+.news_beta{
+  width: 250px;
+  height: 600px;
+  background-color: rgba(200,200,200,0.8);
+  border-radius: 10px;
+  margin-top: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 0px 10px rgba(255,255,255,0.1);
+}
+.news{
+  width: 300px;
+  height: 100px;
+  background-color: rgba(220,220,220,1);
+  border-radius: 10px;
 }
 </style>
 <body>
@@ -22,10 +54,10 @@ animation: fadeIn 1.5s ease-out;
   <h3>最新稳定版</h3>
   <b>马帅城市</b>
   <p>Android 9.0+&Windows 10+</p>
-  <p>Android：alpha 0.5.4</p>
-  <p>Windows：alpha 0.5.2</p>
-  <p>Linux：alpha 0.5.2</p>
-  <p>MacOS：alpha 0.5.2</p>
+  <p>Android：alpha 0.6.0f3</p>
+  <p>Windows：alpha 0.6.121.0</p>
+  <p>Linux：alpha 0.6.0f3</p>
+  <p>MacOS：alpha 0.6.0.121</p>
   <b>马帅快快跑</b>
   <p>Android 8.0+</p>
   <p>Android：beta 0.6.0</p>
@@ -38,13 +70,13 @@ animation: fadeIn 1.5s ease-out;
   <h3>最新测试版</h3>
   <b>马帅城市</b>
   <p>Android 9.0+&Windows 10+</p>
-  <p>Android：alpha 0.5.100.exp.1</p>
-  <p>Windows：alpha 0.5.100.101</p>
-  <p>Linux：alpha 0.5.100.exp.1</p>
-  <p>MacOS：alpha 0.5.100.101</p>
+  <p>Android：alpha 0.6.1.exp.2</p>
+  <p>Windows：alpha 0.6.1006.0</p>
+  <p>Linux：alpha 0.6.1.exp.2</p>
+  <p>MacOS：alpha 0.6.1.106</p>
   <b>马帅快快跑</b>
   <p>Android 8.0+</p>
-  <p>Android：beta 0.7.0.beta.1</p>
+  <p>Android：beta 0.7.0.beta.2</p>
   <b>洞穴跑酷</b>
   <p>Android 7.0+&Windows 10+</p>
   <p>Android：tech demo 0.0.17 preview 2</p>
