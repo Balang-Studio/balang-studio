@@ -1,22 +1,22 @@
 //打开窗口或页面
 function MSFS(){
-    window.open("MSF2.html");
+    window.location.href = "MSF2.html";
 }
 function MSR(){
-    window.open("MSR.html");
+    window.location.href = "MSR.html";
 }
 function HP(){
-    window.open("HoleP.html");
+    window.location.href = "HoleP.html";
 }
 function lhx(){
     window.open("lhx.html");
 }
 function HTS(){
-    window.open("HTS.html");
+    window.location.href = "HTS.html";
 }
 function BRG(){
-    window.open("BackRG.html");
+    window.location.href = "BackRG.html";
 }
 function verinf(){
-  window.open("verinf.html")
+    window.location.href = "verinf.html";
 }
