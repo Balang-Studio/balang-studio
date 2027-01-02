@@ -4,25 +4,16 @@ let find = document.getElementById("find").value;
     if(find == "你好"){
         alert("你好");
     }
-    else if(find == "尼哥"){
-        alert("你妈");
-    }
     else if(find == "洞穴跑酷"){
         window.open("HoleP.html");
     }
     else if(find == "hole parkour"){
         window.open("HoleP.html");
     }
-    else if(find == "马帅养殖场2"){
+    else if(find == "马帅城市"){
         window.open("MSF2.html");
     }
-    else if(find == "马帅养殖场2godot版"){
-        window.open("MSF2.html");
-    }
-    else if(find == "马帅：农场与城市"){
-        window.open("MSF2.html");
-    }
-    else if(find == "MaShuai:Farm&City"){
+    else if(find == "MaShuai City"){
         window.open("MSF2.html");
     }
     else if(find == "马帅快快跑"){
@@ -39,9 +30,6 @@ let find = document.getElementById("find").value;
     }
     /*else if(find == "大梁lhx页面"){
         lhx();
-    }
-    else if(find == "大梁"){
-        alert("马帅工作室成员之一");
     }
     */
     else{
